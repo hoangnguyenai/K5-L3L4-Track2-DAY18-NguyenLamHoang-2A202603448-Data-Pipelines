@@ -8,7 +8,7 @@
 | MSSV | 2A202603448 |
 | Khóa, cấp độ và track | K5, L3/L4, Track 2 |
 | Repo bài nộp | [K5-L3L4-Track2-DAY18-NguyenLamHoang-2A202603448-Data-Pipelines](https://github.com/hoangnguyenai/K5-L3L4-Track2-DAY18-NguyenLamHoang-2A202603448-Data-Pipelines) |
-| Commit được nộp | Commit Lab 18 chứa code, báo cáo và log kiểm thử trên [nhánh `main`](https://github.com/hoangnguyenai/K5-L3L4-Track2-DAY18-NguyenLamHoang-2A202603448-Data-Pipelines/commits/main/) |
+| Commit được nộp | `b5ffe35e1e7ede2b5467714a4b5c3ff37fed23e4` |
 | Môi trường | Windows 10 (build 19045), Python 3.12.10, pytest 8.4.2 |
 
 ## 2. Tóm tắt cách làm
